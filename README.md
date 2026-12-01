@@ -11,6 +11,6 @@ This repository houses the open-source training curriculum, primary-source resea
 * `SESSION-BACKLOG.md` — Chronological log of training sessions, bottlenecks diagnosed, and delegate outcomes
 
 ## Cohort Impact Metrics (2026–2027)
-* **Active Delegates Mentored:** 15
+* **Active Delegates Mentored:** 10
 * **Position Papers Audited:** 0 (Tracking Live)
 * **Circuit Awards Won:** 0 (Tracking Live)
