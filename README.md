@@ -6,8 +6,9 @@ This repository houses the open-source training curriculum, primary-source resea
 
 ## Repository Architecture
 * `/01-curriculum/` — Training modules (Treaty auditing, macroeconomic bloc framing, resolution drafting)
-* `/02-policy briefs/` — Research papers and templates for delegates to use
-* `/03-simulations/` — Custom crisis cabinet prompts and rapid directive drills
+* `/02-policy-briefs/` — Research papers and templates for delegates to use
+* `/simulations/` — Custom rapid fire drills
+* `/04-models/` — Simulations delegates will use to practice
 * `SESSION-BACKLOG.md` — Chronological log of training sessions, bottlenecks diagnosed, and delegate outcomes
 
 ## Cohort Impact Metrics (2026–2027)
