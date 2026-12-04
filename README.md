@@ -2,7 +2,7 @@
 **Role:** Policy Director & Club Training Lab Director  
 **Institution:** William Carey Academy (Chattogram, Bangladesh) 
 ## Overview
-This repository houses the open-source training curriculum, primary-source research protocols, crisis-simulation prompts, and delegate evaluation rubrics engineered to standardize Model United Nations preparation and tournament execution.
+This repository houses the open-source training curriculum, primary-source research protocols, crisis-simulation prompts, and delegate evaluation rubrics engineered to standardize Model United Nations preparation and tournament execution. Note: I used Ai to design this repository and its coding. However, all the content is mine including guides, research papers, and logs.
 
 ## Repository Architecture
 * `/01-curriculum/` — Training modules (Treaty auditing, macroeconomic bloc framing, resolution drafting)
