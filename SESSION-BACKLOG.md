@@ -6,9 +6,10 @@
 - Session 1: Basic RoP — roll call, quorum, agenda, GSL (theory only)
 - Session 2: Basic RoP — moderated/unmoderated caucuses, motion framing (theory only)
 - Session 3: Basic RoP — points and yields (theory only)
+- Session 4: Live RoP and GSL drill on "Global Education Access" (8 delegates)
 
 ## Next
--  Run first live RoP/GSL drill
+-  Run first live RoP/GSL drill (x)
 -  Score baseline position paper drafts
 -  Run resolution-drafting & mock committee prep
 -  Log CUMUN 2027 results & final scores
