@@ -7,6 +7,7 @@
 - Session 2: Basic RoP — moderated/unmoderated caucuses, motion framing (theory only)
 - Session 3: Basic RoP — points and yields (theory only)
 - Session 4: Live RoP and GSL drill on "Global Education Access" (8 delegates)
+- Session 5: Live RoP and Consultation on "Women's Education in the Developing World"
 
 ## Next
 -  Run first live RoP/GSL drill (x)
